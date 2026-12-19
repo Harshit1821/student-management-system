@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 import "./App.css";
 
-const API_URL = "http://127.0.0.1:8000/students";
+const API_URL =import.meta.env.VITE_API_URL;
 
 const emptyForm = {
   id: "",
